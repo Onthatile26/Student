@@ -1,0 +1,136 @@
+import Navbar from "../Components/Layout/Navbar";
+import Sidebar from "../Components/Layout/Sidebar";
+
+import {
+  CalendarDays,
+} from "lucide-react";
+
+function Timetable() {
+
+  const timetable = [
+
+    {
+      day: "Monday",
+      module: "Web Development",
+      time: "08:00 - 10:00",
+      venue: "Lab 1",
+    },
+
+    {
+      day: "Tuesday",
+      module: "Networking",
+      time: "10:00 - 12:00",
+      venue: "Room 202",
+    },
+
+    {
+      day: "Wednesday",
+      module: "Database Systems",
+      time: "09:00 - 11:00",
+      venue: "Lab 3",
+    },
+
+    {
+      day: "Thursday",
+      module: "Cyber Security",
+      time: "13:00 - 15:00",
+      venue: "Lab 5",
+    },
+
+  ];
+
+  return (
+    <div className="flex">
+
+      <Sidebar />
+
+      <div className="ml-64 w-full min-h-screen bg-gray-100">
+
+        <Navbar />
+
+        <div className="p-6">
+
+          <div className="bg-white p-8 rounded-3xl shadow-md">
+
+            <h1 className="text-4xl font-bold flex items-center gap-3 mb-8">
+
+              <CalendarDays size={40} />
+
+              Student Timetable
+
+            </h1>
+
+            <div className="overflow-x-auto">
+
+              <table className="w-full">
+
+                <thead>
+
+                  <tr className="bg-blue-700 text-white">
+
+                    <th className="p-4 text-left">
+                      Day
+                    </th>
+
+                    <th className="p-4 text-left">
+                      Module
+                    </th>
+
+                    <th className="p-4 text-left">
+                      Time
+                    </th>
+
+                    <th className="p-4 text-left">
+                      Venue
+                    </th>
+
+                  </tr>
+
+                </thead>
+
+                <tbody>
+
+                  {timetable.map((item, index) => (
+
+                    <tr
+                      key={index}
+                      className="border-b"
+                    >
+
+                      <td className="p-4">
+                        {item.day}
+                      </td>
+
+                      <td className="p-4">
+                        {item.module}
+                      </td>
+
+                      <td className="p-4">
+                        {item.time}
+                      </td>
+
+                      <td className="p-4">
+                        {item.venue}
+                      </td>
+
+                    </tr>
+
+                  ))}
+
+                </tbody>
+
+              </table>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  );
+}
+
+export default Timetable;
