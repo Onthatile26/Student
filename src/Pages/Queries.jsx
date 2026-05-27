@@ -27,21 +27,26 @@ function Queries() {
   };
 
   return (
-    <div className="flex">
 
+    <div className="bg-gray-100 min-h-screen">
+
+      {/* KEEP BLUE SIDEBAR */}
       <Sidebar />
 
-      <div className="ml-64 w-full min-h-screen bg-gray-100">
+      {/* REMOVE WHITE SIDEBAR SPACE */}
+      <div className="w-full lg:pl-64">
 
         <Navbar />
 
-        <div className="p-6">
+        <div className="p-4 lg:p-6 pt-24">
 
-          <div className="bg-white p-8 rounded-3xl shadow-md">
+          {/* QUERY CARD */}
 
-            <h1 className="text-4xl font-bold flex items-center gap-3 mb-8">
+          <div className="bg-white p-4 lg:p-8 rounded-3xl border border-gray-100">
 
-              <MessageSquare size={40} />
+            <h1 className="text-2xl lg:text-4xl font-bold flex items-center gap-3 mb-8">
+
+              <MessageSquare size={35} />
 
               Student Queries
 
@@ -67,7 +72,7 @@ function Queries() {
                 setQuery(e.target.value)
               }
               placeholder="Type your query here..."
-              className="w-full border p-5 rounded-2xl h-40 outline-none"
+              className="w-full border p-5 rounded-2xl h-40 outline-none resize-none"
             />
 
             {/* BUTTON */}
@@ -90,6 +95,7 @@ function Queries() {
       </div>
 
     </div>
+
   );
 }
 

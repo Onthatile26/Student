@@ -19,15 +19,17 @@ function Assessments() {
   return (
     <div className="flex">
 
+      {/* KEEP BLUE SIDEBAR */}
       <Sidebar />
 
-      <div className="ml-64 w-full">
+      {/* REMOVE EMPTY WHITE SIDEBAR SPACE ON MOBILE */}
+      <div className="w-full lg:ml-64 min-h-screen bg-gray-100">
 
         <Navbar />
 
-        <div className="p-6">
+        <div className="p-4 lg:p-6 pt-24 lg:pt-6">
 
-          <h1 className="text-4xl font-bold mb-8">
+          <h1 className="text-3xl lg:text-4xl font-bold mb-8">
             Assessments
           </h1>
 
@@ -37,7 +39,7 @@ function Assessments() {
 
               <div
                 key={index}
-                className="bg-white p-6 rounded-2xl shadow-md"
+                className="bg-white p-6 rounded-2xl border border-gray-100"
               >
 
                 <h2 className="text-2xl font-bold">

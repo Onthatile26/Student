@@ -30,21 +30,26 @@ function Exams() {
   ];
 
   return (
-    <div className="flex">
 
+    <div className="bg-gray-100 min-h-screen">
+
+      {/* KEEP BLUE SIDEBAR */}
       <Sidebar />
 
-      <div className="ml-64 w-full min-h-screen bg-gray-100">
+      {/* REMOVE WHITE SIDEBAR SPACE */}
+      <div className="w-full lg:pl-64">
 
         <Navbar />
 
-        <div className="p-6">
+        <div className="p-4 lg:p-6 pt-24">
 
-          <div className="bg-white p-8 rounded-3xl shadow-md">
+          {/* EXAM CARD */}
 
-            <h1 className="text-4xl font-bold flex items-center gap-3 mb-8">
+          <div className="bg-white p-4 lg:p-8 rounded-3xl border border-gray-100">
 
-              <FileText size={40} />
+            <h1 className="text-2xl lg:text-4xl font-bold flex items-center gap-3 mb-8">
+
+              <FileText size={35} />
 
               Exam Timetable
 
@@ -56,10 +61,10 @@ function Exams() {
 
                 <div
                   key={index}
-                  className="border p-6 rounded-2xl"
+                  className="border border-gray-200 p-6 rounded-2xl"
                 >
 
-                  <h2 className="text-2xl font-bold">
+                  <h2 className="text-xl lg:text-2xl font-bold">
 
                     {exam.module}
 
@@ -94,6 +99,7 @@ function Exams() {
       </div>
 
     </div>
+
   );
 }
 

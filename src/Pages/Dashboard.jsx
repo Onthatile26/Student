@@ -1,13 +1,8 @@
 import Navbar from "../Components/Layout/Navbar";
-
 import Sidebar from "../Components/Layout/Sidebar";
-
 import DashboardCards from "../Components/UI/DashboardCards";
-
 import DashboardCourses from "../Components/UI/DashboardCourses";
-
-import DashboardResults from "../Components/UI/DashboardResults";3
-
+import DashboardResults from "../Components/UI/DashboardResults";
 import DashboardAssessments from "../Components/UI/DashboardAssessments";
 
 function Dashboard() {
@@ -24,7 +19,7 @@ function Dashboard() {
 
       <Sidebar />
 
-      <div className="lg:ml-64 w-full min-h-screen bg-gray-100">
+      <div className="lg:ml-64 w-full min-h-screen bg-gray-50">
 
         <Navbar />
 
@@ -32,7 +27,7 @@ function Dashboard() {
 
           {/* WELCOME CARD */}
 
-          <div className="bg-white p-8 rounded-3xl shadow-md mb-10">
+          <div className="bg-white p-8 rounded-3xl border border-gray-100 mb-10">
 
             <h1 className="text-4xl font-bold">
 

@@ -145,23 +145,25 @@ function Results() {
   return (
     <div className="flex">
 
+      {/* KEEP BLUE SIDEBAR */}
       <Sidebar />
 
-      <div className="ml-64 w-full min-h-screen bg-gray-100">
+      {/* REMOVE EMPTY MOBILE SIDEBAR SPACE */}
+      <div className="w-full lg:ml-64 min-h-screen bg-gray-100">
 
         <Navbar />
 
-        <div className="p-6">
+        <div className="p-4 lg:p-6 pt-24 lg:pt-6">
 
           {/* RESULTS TABLE */}
 
-          <div className="bg-white p-8 rounded-2xl shadow-md">
+          <div className="bg-white p-4 lg:p-8 rounded-2xl border border-gray-100">
 
-            <div className="flex justify-between items-center mb-8">
+            <div className="flex flex-col lg:flex-row justify-between lg:items-center gap-4 mb-8">
 
-              <h1 className="text-4xl font-bold text-blue-900 flex items-center gap-3">
+              <h1 className="text-2xl lg:text-4xl font-bold text-blue-900 flex items-center gap-3">
 
-                <Trophy size={40} />
+                <Trophy size={35} />
 
                 My Results
 
@@ -169,7 +171,7 @@ function Results() {
 
               <button
                 onClick={sendEmail}
-                className="bg-blue-600 text-white px-6 py-3 rounded-xl hover:bg-blue-700 flex items-center gap-2"
+                className="bg-blue-600 text-white px-4 lg:px-6 py-3 rounded-xl flex items-center gap-2"
               >
 
                 <Mail size={20} />
@@ -180,27 +182,29 @@ function Results() {
 
             </div>
 
-            <div className="overflow-x-auto">
+            {/* RESPONSIVE TABLE */}
 
-              <table className="w-full">
+            <div className="w-full overflow-x-auto">
+
+              <table className="min-w-[800px] w-full border-collapse">
 
                 <thead>
 
                   <tr className="bg-blue-900 text-white">
 
-                    <th className="p-4 text-left">
+                    <th className="p-4 text-left whitespace-nowrap">
                       Module
                     </th>
 
-                    <th className="p-4 text-left">
+                    <th className="p-4 text-left whitespace-nowrap">
                       Mark
                     </th>
 
-                    <th className="p-4 text-left">
+                    <th className="p-4 text-left whitespace-nowrap">
                       Status
                     </th>
 
-                    <th className="p-4 text-left">
+                    <th className="p-4 text-left whitespace-nowrap">
                       Supplementary Date
                     </th>
 
@@ -217,16 +221,16 @@ function Results() {
                       className="border-b"
                     >
 
-                      <td className="p-4">
+                      <td className="p-4 whitespace-nowrap">
                         {result.module}
                       </td>
 
-                      <td className="p-4 font-bold">
+                      <td className="p-4 font-bold whitespace-nowrap">
                         {result.mark}%
                       </td>
 
                       <td
-                        className={`p-4 font-bold flex items-center gap-2 ${getColor(result.mark)}`}
+                        className={`p-4 font-bold flex items-center gap-2 whitespace-nowrap ${getColor(result.mark)}`}
                       >
 
                         {result.mark >= 75 && (
@@ -246,7 +250,7 @@ function Results() {
 
                       </td>
 
-                      <td className="p-4">
+                      <td className="p-4 whitespace-nowrap">
 
                         {result.mark < 50
                           ? result.suppDate
@@ -272,7 +276,7 @@ function Results() {
 
             {/* PASSED */}
 
-            <div className="bg-green-500 text-white p-6 rounded-2xl shadow-md">
+            <div className="bg-green-500 text-white p-6 rounded-2xl">
 
               <div className="flex justify-between items-center">
 
@@ -302,7 +306,7 @@ function Results() {
 
             {/* DISTINCTIONS */}
 
-            <div className="bg-blue-500 text-white p-6 rounded-2xl shadow-md">
+            <div className="bg-blue-500 text-white p-6 rounded-2xl">
 
               <div className="flex justify-between items-center">
 
@@ -332,7 +336,7 @@ function Results() {
 
             {/* SUPPLEMENTARY */}
 
-            <div className="bg-red-500 text-white p-6 rounded-2xl shadow-md">
+            <div className="bg-red-500 text-white p-6 rounded-2xl">
 
               <div className="flex justify-between items-center">
 

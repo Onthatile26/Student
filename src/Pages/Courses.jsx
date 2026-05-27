@@ -68,17 +68,21 @@ function Courses() {
   return (
     <div className="flex">
 
+      {/* KEEP OLD BLUE SIDEBAR */}
       <Sidebar />
 
-      <div className="ml-64 w-full min-h-screen bg-gray-100">
+      {/* REMOVE EMPTY SPACE ON MOBILE */}
+      <div className="w-full lg:ml-64 min-h-screen bg-gray-100">
 
         <Navbar />
 
-        <div className="p-6">
+        <div className="p-4 lg:p-6 pt-24 lg:pt-6">
 
-          <div className="bg-white p-8 rounded-2xl shadow-md">
+          {/* COURSE REGISTRATION */}
 
-            <h1 className="text-4xl font-bold text-blue-900 mb-8">
+          <div className="bg-white p-6 lg:p-8 rounded-2xl border border-gray-100">
+
+            <h1 className="text-3xl lg:text-4xl font-bold text-blue-900 mb-8">
               Course Registration
             </h1>
 
@@ -112,9 +116,9 @@ function Courses() {
 
           {/* REGISTERED COURSES */}
 
-          <div className="bg-white p-8 rounded-2xl shadow-md mt-10">
+          <div className="bg-white p-6 lg:p-8 rounded-2xl border border-gray-100 mt-10">
 
-            <h2 className="text-3xl font-bold text-blue-900 mb-6">
+            <h2 className="text-2xl lg:text-3xl font-bold text-blue-900 mb-6">
               My Registered Courses
             </h2>
 
@@ -129,7 +133,7 @@ function Courses() {
                     className="bg-blue-100 p-4 rounded-xl flex justify-between items-center"
                   >
 
-                    <span>
+                    <span className="font-medium">
                       {course}
                     </span>
 

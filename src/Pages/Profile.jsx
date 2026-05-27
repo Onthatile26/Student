@@ -146,7 +146,8 @@ function Profile() {
 
           {/* PROFILE CARD */}
 
-          <div className="bg-white p-8 rounded-3xl shadow-md">
+          {/* Removed shadow-md */}
+          <div className="bg-white p-8 rounded-3xl border border-gray-100">
 
             {/* TOP */}
 
@@ -456,7 +457,8 @@ function Profile() {
 
           {/* MODULES */}
 
-          <div className="bg-white p-8 rounded-3xl shadow-md mt-10">
+          {/* Removed shadow-md */}
+          <div className="bg-white p-8 rounded-3xl border border-gray-100 mt-10">
 
             <h2 className="text-3xl font-bold flex items-center gap-3 mb-8">
 

@@ -133,7 +133,7 @@ function Fees() {
 
           {/* HEADER */}
 
-          <div className="bg-white p-8 rounded-3xl shadow-md mb-10">
+          <div className="bg-white p-8 rounded-3xl border border-gray-100 mb-10">
 
             <h1 className="text-4xl font-bold flex items-center gap-3">
 
@@ -153,7 +153,7 @@ function Fees() {
 
           {/* STUDENT INFO */}
 
-          <div className="bg-white p-8 rounded-3xl shadow-md mb-10">
+          <div className="bg-white p-8 rounded-3xl border border-gray-100 mb-10">
 
             <h2 className="text-2xl font-bold mb-6">
 
@@ -205,7 +205,7 @@ function Fees() {
 
             {/* TOTAL */}
 
-            <div className="bg-white p-8 rounded-3xl shadow-md">
+            <div className="bg-white p-8 rounded-3xl border border-gray-100">
 
               <h2 className="text-xl font-bold mb-4">
 
@@ -223,7 +223,7 @@ function Fees() {
 
             {/* PAID */}
 
-            <div className="bg-white p-8 rounded-3xl shadow-md">
+            <div className="bg-white p-8 rounded-3xl border border-gray-100">
 
               <h2 className="text-xl font-bold mb-4">
 
@@ -241,7 +241,7 @@ function Fees() {
 
             {/* BALANCE */}
 
-            <div className="bg-white p-8 rounded-3xl shadow-md">
+            <div className="bg-white p-8 rounded-3xl border border-gray-100">
 
               <h2 className="text-xl font-bold mb-4">
 
@@ -261,7 +261,7 @@ function Fees() {
 
           {/* PAYMENT FORM */}
 
-          <div className="bg-white p-8 rounded-3xl shadow-md mb-10">
+          <div className="bg-white p-8 rounded-3xl border border-gray-100 mb-10">
 
             <h2 className="text-3xl font-bold mb-8">
 
@@ -407,7 +407,7 @@ function Fees() {
 
           {/* STATUS */}
 
-          <div className="bg-white p-8 rounded-3xl shadow-md">
+          <div className="bg-white p-8 rounded-3xl border border-gray-100">
 
             <h2 className="text-3xl font-bold mb-8">
 
